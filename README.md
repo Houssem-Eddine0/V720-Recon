@@ -75,8 +75,8 @@ L'absence de puce mémoire externe rendant le dumping SPI traditionnel impossibl
 
 ## 📸 Galerie
 
-*(Ajoute ici tes photos : capture Wireshark, macro du circuit imprimé, et photo de ton montage avec le fer à souder et le CH341A).*
+<img src="/IMG/IMG_8683.jpeg" alt="Photo du PCB + pates soudées" width="500">
 
 ---
-**Auteur :** [Ton Nom/Pseudo]
+**Auteur :** Houssem-Eddine0
 **Outils :** Wireshark, CH341A, PuTTY, Fer à souder, Patience.
